@@ -1,0 +1,2 @@
+# Tailscale 开机自启（加在文件末尾）
+/opt/tailscale/tailscale up --advertise-exit-node 2>/dev/null &

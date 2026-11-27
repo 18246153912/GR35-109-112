@@ -1,0 +1,23 @@
+build/
+runtime/
+probe/output/
+__pycache__/
+*.pyc
+*.log
+config/device.ini
+
+# Windows
+Thumbs.db
+Desktop.ini
+*.lnk
+$RECYCLE.BIN/
+
+# PowerShell
+*.ps1.bak
+
+# Trae
+.trae/
+
+# 本地临时目录
+掌机实际配置/
+掌机实际脚本/test.txt
